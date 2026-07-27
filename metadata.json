@@ -1,0 +1,6 @@
+{
+  "name": "Stock & Forex AI Prediction Ecosystem",
+  "description": "Digital intelligence platform for stock, forex, and crypto predictions featuring an AI ensemble decision engine, data fusion, risk analytics, and Gemini market insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
